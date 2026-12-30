@@ -11,6 +11,7 @@ Cấu trúc dữ liệu từ các nguồn tuy khác nhau nhưng sẽ được đ
 * [xSTOCKFULL     - Full bảng giá](https://github.com/SanbiVN/StockAndFinacial_VnData_Excel/releases/download/xStockFull/xStockFull_v2.20.xlsm)
 * [xSTOCKivm - Danh mục đầu tư](https://github.com/SanbiVN/StockAndFinacial_VnData_Excel/releases/download/xSTOCKivm/xSTOCKivm_v2.0.xlsm)
 
+Bảng giá Full trên Google Sheet: https://docs.google.com/spreadsheets/d/11syLX0227LzKhS0VQepih08OCiN_BlgFa5LtURRwMu4/edit?usp=sharing
 
 
 Ứng dụng Lấy dữ liệu Chứng Khoán và Tài chính trực tuyến vào bảng tính Excel thu thập dữ liệu bao gồm:
